@@ -1,3 +1,3 @@
 ---
 packages:
-- name: mvdan/sh@v3.14.1
+- name: mvdan/sh@v3.15.0
