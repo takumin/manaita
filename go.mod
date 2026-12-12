@@ -3,7 +3,7 @@ module github.com/takumin/manaita
 go 1.27.5
 
 require (
-	github.com/urfave/cli/v3 v3.14.0
+	github.com/urfave/cli/v3 v3.15.0
 	go.yaml.in/yaml/v4 v4.0.0
 	golang.org/x/sync v0.25.0
 	golang.org/x/term v0.49.0
